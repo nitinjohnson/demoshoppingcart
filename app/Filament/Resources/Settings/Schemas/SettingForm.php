@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Filament\Resources\Settings\Schemas;
+
+use Filament\Forms\Components\FileUpload;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
+use Filament\Schemas\Schema;
+
+class SettingForm
+{
+    public static function configure(Schema $schema): Schema
+    {
+        return $schema
+            ->components([
+                TextInput::make('key')
+                    ->required()
+                    ->maxLength(255)
+                    ->unique(ignoreRecord: true)
+                    ->helperText('Setting key (e.g., site_name, site_logo)'),
+                Textarea::make('value')
+                    ->columnSpanFull()
+                    ->rows(3),
+            ]);
+    }
+}

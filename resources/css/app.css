@@ -1,0 +1,11 @@
+/* FreshCart Template CSS - Imported via app.blade.php */
+
+/* Swiper Pagination Styling */
+.swiper-pagination-bullet {
+    background-color: #d1d5db !important;
+    opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #16a34a !important;
+}
